@@ -41,7 +41,7 @@ cp -r greatwork-direction greatwork-upwind greatwork-friction cangjie-how-to-do-
 
 - 编译器：cangjie-tools v2.5.0，pack 变体
 - Bundle：`bundle.how-to-do-great-work`
-- `BUILD_MANIFEST.json`：发布文件哈希与构建决策
+- `BUILD_MANIFEST.json`：发布文件哈希清单（用于核验文件完整性）
 - `capability-destinations.json`：能力去向映射
 
 ## 许可
