@@ -1,0 +1,40 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "cangjie-how-to-do-great-work\\references\\capabilities\\frontier.md": "5a9161692135ca21dccfee25b2b6e1fe64dea60f78a4bef57e867c0e86a70a6b",
+    "cangjie-how-to-do-great-work\\references\\capabilities\\greatwork-direction.md": "21cf74a5de611c1ed1f59f43b39dc0038253d388a85968dcfbbd9de261a1adfd",
+    "cangjie-how-to-do-great-work\\references\\capabilities\\greatwork-friction.md": "b0894b59643e80d4172d8ceb9d7f923c5262ed50af86c1eb459e5bbacd6a75c5",
+    "cangjie-how-to-do-great-work\\references\\capabilities\\greatwork-upwind.md": "7accb3c5adaa87ae97352ea1329332b2c61e26181839b382e73eca1272760ba4",
+    "cangjie-how-to-do-great-work\\references\\capabilities\\imitation.md": "4cc5b004fea1f87a8f6ba5e81b5cab3df9a13b43e498dcf560c2e375dc72d5a5",
+    "cangjie-how-to-do-great-work\\references\\capabilities\\originality-generation.md": "26462b25db47c89b100d7eb2d950aa19de81b0b534b2b0ecaa3ab43b68f53cc4",
+    "cangjie-how-to-do-great-work\\references\\capability-index.md": "b9890eb0ca9362b8c5348dabb1473fbb63c9d38ae9f7fcb9904b1b8ecb6f54f2",
+    "cangjie-how-to-do-great-work\\references\\cheatsheet.md": "a18bc8cdf522edfbbad68a589e4538d8efa06889c97ab97411b4dc2780dc597d",
+    "cangjie-how-to-do-great-work\\references\\glossary.md": "7700d0ceef5b47c7b5134fc3703e20cde4d7221ecd9f274942b603d1dee53824",
+    "cangjie-how-to-do-great-work\\references\\overview.md": "b06a19e814a62a4c9718bc1ff2aab0c5dad2094526143b851b5973ee6da65bd5",
+    "cangjie-how-to-do-great-work\\SKILL.md": "6ce47f1372f54cff2793e06e5559f0179539010796e50e6addf40159c5c9894e",
+    "capability-destinations.json": "199a55c813aca2aaffcaf5bc5bcfbe6d6651adb2f9a27a26a27b34d65d9ef0de",
+    "greatwork-direction\\SKILL.md": "449711d989a46b887f08e7353db5c9b1d0a80569f0d01f6d6336d99408116c1f",
+    "greatwork-friction\\SKILL.md": "9b9de1050bbcfd5dd6cd75514fc86f213a08927a61bd770adb17a200b89c6177",
+    "greatwork-upwind\\SKILL.md": "7149a346ae3f29807c6d5bbb65497d3060660854d526f33c32eb2139b2a0df0a"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.how-to-do-great-work",
+  "bundle_sha256": "1ea64c95bcc18cd800289e0a3957f2df056a6189107d266bff242d7fe95d9ada",
+  "variant": "pack",
+  "run_id": "run-20261214-113121-e562b0",
+  "decision": {
+    "schema_version": 1,
+    "requested": "pack",
+    "selected": "pack",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 3,
+    "capability_count": 6,
+    "reasons": [
+      "用户显式选择 pack，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "single（1 个入口 + 6 张内部能力卡）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

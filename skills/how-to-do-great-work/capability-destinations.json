@@ -1,0 +1,33 @@
+{
+  "generated_by": "cangjie-tools v2.5.0",
+  "bundle_id": "bundle.how-to-do-great-work",
+  "router_entrypoint": "cangjie-how-to-do-great-work",
+  "entrypoint_count": 4,
+  "capability_count": 6,
+  "destinations": {
+    "cap.greatwork.direction": {
+      "promoted_to": "greatwork-direction",
+      "router_view": "cangjie-how-to-do-great-work/references/capabilities/greatwork-direction.md"
+    },
+    "cap.greatwork.upwind": {
+      "promoted_to": "greatwork-upwind",
+      "router_view": "cangjie-how-to-do-great-work/references/capabilities/greatwork-upwind.md"
+    },
+    "cap.greatwork.friction": {
+      "promoted_to": "greatwork-friction",
+      "router_view": "cangjie-how-to-do-great-work/references/capabilities/greatwork-friction.md"
+    },
+    "cap.greatwork.frontier": {
+      "served_by": "cangjie-how-to-do-great-work",
+      "card": "cangjie-how-to-do-great-work/references/capabilities/frontier.md"
+    },
+    "cap.greatwork.imitation": {
+      "served_by": "cangjie-how-to-do-great-work",
+      "card": "cangjie-how-to-do-great-work/references/capabilities/imitation.md"
+    },
+    "cap.greatwork.originality-generation": {
+      "served_by": "cangjie-how-to-do-great-work",
+      "card": "cangjie-how-to-do-great-work/references/capabilities/originality-generation.md"
+    }
+  }
+}
