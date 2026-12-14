@@ -46,4 +46,6 @@ cp -r greatwork-direction greatwork-upwind greatwork-friction cangjie-how-to-do-
 
 ## 许可
 
-待确认。发布前请自行选定许可证；Paul Graham 原文的一切权利归作者所有，如需引用原文或商用请另行取得授权。
+本仓库中的蒸馏与方法论重构内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名-非商业-相同方式共享 4.0 国际）许可：在署名、非商业使用、且衍生作品采用相同许可的前提下，允许复制、修改与再分发。
+
+该许可**不适用于** Paul Graham 的原文《How to Do Great Work》——原文的一切权利归作者所有，本仓库不含原文全文。如需引用原文或进行商业使用，请另行取得作者授权。
