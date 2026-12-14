@@ -1,5 +1,4 @@
 {
-  "tool": "cangjie-tools v2.5.0",
   "published_hashes": {
     "cangjie-how-to-do-great-work\\references\\capabilities\\frontier.md": "5a9161692135ca21dccfee25b2b6e1fe64dea60f78a4bef57e867c0e86a70a6b",
     "cangjie-how-to-do-great-work\\references\\capabilities\\greatwork-direction.md": "21cf74a5de611c1ed1f59f43b39dc0038253d388a85968dcfbbd9de261a1adfd",
@@ -16,25 +15,5 @@
     "greatwork-direction\\SKILL.md": "449711d989a46b887f08e7353db5c9b1d0a80569f0d01f6d6336d99408116c1f",
     "greatwork-friction\\SKILL.md": "9b9de1050bbcfd5dd6cd75514fc86f213a08927a61bd770adb17a200b89c6177",
     "greatwork-upwind\\SKILL.md": "7149a346ae3f29807c6d5bbb65497d3060660854d526f33c32eb2139b2a0df0a"
-  },
-  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
-  "bundle_id": "bundle.how-to-do-great-work",
-  "bundle_sha256": "1ea64c95bcc18cd800289e0a3957f2df056a6189107d266bff242d7fe95d9ada",
-  "variant": "pack",
-  "run_id": "run-20261214-113121-e562b0",
-  "decision": {
-    "schema_version": 1,
-    "requested": "pack",
-    "selected": "pack",
-    "decision_policy": "single-first-v1",
-    "skill_budget": 8,
-    "promoted_count": 3,
-    "capability_count": 6,
-    "reasons": [
-      "用户显式选择 pack，auto 决策器不覆盖用户选择"
-    ],
-    "alternative": "single（1 个入口 + 6 张内部能力卡）",
-    "user_confirmed": true,
-    "preserve_strategy_on_update": true
   }
 }
